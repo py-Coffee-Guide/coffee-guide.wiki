@@ -1,47 +1,47 @@
 Напитки
 
-name: эспрессо
+name: Эспрессо
 slug: espresso
-name: американо
+name: Американо
 slug: americano
-name: фильтр кофе
+name: Фильтр кофе
 slug: coffee filter
-name: капучино
+name: Капучино
 slug: cappuccino
-name: латте
+name: Латте
 slug: latte
-name: флэт Уайт
-slug: flat White
+name: Флэт Уайт
+slug: flat white
 
 Альтернатива
 
 name: V60
-slug: V60
-name: кемекс
+slug: v60
+name: Кемекс
 slug: chemex
-name: аэропресс
+name: Аэропресс
 slug: aeropress
-name: френч-пресс
+name: Френч-пресс
 slug: french press
 
 Доступно
 
-name: альтернатива
+name: Альтернатива
 slug: alternative
-name: субмарина
+name: Submarine
 slug: submarine
-name: la Marzocco
+name: La Marzocco
 slug: la Marzocco
-name: сварщица
+name: Сварщица
 slug: welder
-name: безлактозное молоко
+name: Безлактозное молоко
 slug: lactose-free milk
 
 Дополнительно
 
-name: декаф
+name: Декаф
 slug: decaf
-name: продажа зерна
+name: Продажа зерна
 slug: selling grain
-name: можно с животными
+name: Можно с животными
 slug: dog friendly
