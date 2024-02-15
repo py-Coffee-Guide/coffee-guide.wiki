@@ -1,9 +1,9 @@
 Напитки
 
-name: Эспрессо
-slug: espresso
-name: Американо
-slug: americano
+- name: Эспрессо
+- slug: espresso
+- name: Американо
+- slug: americano
 name: Фильтр кофе
 slug: coffee filter
 name: Капучино
